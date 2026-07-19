@@ -1,0 +1,13 @@
+# Python packages needed for this project.
+# Install them all with:  pip install -r requirements.txt
+
+flask>=3.0
+pandas>=2.2
+numpy>=1.26
+# scikit-learn is capped below 1.10 on purpose: PassiveAggressiveClassifier
+# (one of the 4 models this project compares) is deprecated starting in
+# scikit-learn 1.8 and is scheduled to be REMOVED in 1.10. Capping it
+# keeps the project working. See the README "Common errors and fixes"
+# section for details.
+scikit-learn>=1.5,<1.10
+nltk>=3.8

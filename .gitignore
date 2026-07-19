@@ -1,0 +1,22 @@
+# Byte-compiled Python files
+__pycache__/
+*.pyc
+
+# Virtual environment folder
+venv/
+env/
+.venv/
+
+# NLTK downloaded data (each computer downloads its own copy automatically)
+nltk_data/
+
+# OS/editor junk files
+.DS_Store
+.vscode/
+*.log
+
+# Uncomment the lines below if you do NOT want to upload the trained
+# model files or the large dataset to GitHub:
+# model.pkl
+# vector.pkl
+# data/train.csv
