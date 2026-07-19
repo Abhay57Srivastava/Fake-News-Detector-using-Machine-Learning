@@ -1,4 +1,4 @@
-# 📰 Fake News Detector
+# 📰 Fake News Detector Using Machine Learning
 
 A complete, beginner-friendly web app that reads a news article and predicts
 whether it looks like **Fake News** or **Real News**, using a Machine
