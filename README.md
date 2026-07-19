@@ -1,4 +1,4 @@
-# 📰 Fake News Detector — v2 (Rebuilt Training Pipeline)
+# 📰 Fake News Detector Using Machine Learning
 
 This is a rebuilt version of the training pipeline for the Fake News
 Detector. **The Flask web app (`app.py`, `templates/`, `static/`) has not
